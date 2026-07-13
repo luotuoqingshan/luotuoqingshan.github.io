@@ -16,12 +16,14 @@ $$^*$$ stands for equal contribution and *italics* refers to alphabetical order.
 - Suboptimality bounds for trace-bounded SDPs enable a faster and scalable low-rank SDP solver SDPLR+.  
   **Yufan Huang**, David F. Gleich.  
   [[paper](https://arxiv.org/abs/2406.10407) | [code](https://github.com/luotuoqingshan/SDPLRPlus.jl)]
-  
-- A Cheeger Inequality for Size-Specific Conductance.   
-  **Yufan Huang**, David F. Gleich.  
-  [[paper](https://arxiv.org/abs/2303.11452)]
 
 ## Scholarly Publications
+
+- A Cheeger Inequality for Size-Specific Conductance.   
+  **Yufan Huang**, David F. Gleich.  
+  Discrete Mathematics.
+  [[arxiv](https://arxiv.org/abs/2303.11452) | 
+  [paper](https://www.sciencedirect.com/science/article/pii/S0012365X26003225?dgcid=author)]
 
 - Faster negative length shortest paths by bootstrapping hop reducers.  
   ***Yufan Huang***, Peter Jin, Kent Quanrud.  
